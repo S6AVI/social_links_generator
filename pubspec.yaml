@@ -1,6 +1,6 @@
 name: social_links_generator
 description: "A simple Dart package to generate social media profile links for popular platforms."
-version: 0.0.2
+version: 0.0.3
 homepage: https://github.com/S6AVI/social_links_generator
 repository: https://github.com/S6AVI/social_links_generator
 issue_tracker: https://github.com/S6AVI/social_links_generator/issues
